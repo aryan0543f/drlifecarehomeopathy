@@ -103,7 +103,7 @@ export default function Navbar() {
                 )
               })}
               <a
-                href="#appointment"
+                href="/#appointment"
                 className="bg-healing-emerald text-canvas-pure px-5 py-2.5 rounded-full font-semibold text-sm hover:bg-healing-teal transition-all shadow-md hover:shadow-lg hover:scale-105"
               >
                 Book Consultation
@@ -153,7 +153,7 @@ export default function Navbar() {
                   )
                 })}
                 <a
-                  href="#appointment"
+                  href="/#appointment"
                   onClick={() => setIsMobileMenuOpen(false)}
                   className="bg-healing-emerald text-canvas-pure px-6 py-3 rounded-full font-semibold text-center hover:bg-healing-teal transition-all shadow-md"
                 >
