@@ -1,6 +1,6 @@
 'use client'
 
-import { MapPin, Phone, Mail, Heart, Youtube, Instagram, Facebook } from 'lucide-react'
+import { MapPin, Phone, Heart, Youtube, Instagram, Facebook } from 'lucide-react'
 import Image from 'next/image'
 import { clinicInfo } from '@/lib/data'
 

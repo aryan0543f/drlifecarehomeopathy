@@ -9,7 +9,7 @@ import {
 import { treatments, categories } from '@/lib/data'
 import { clinicInfo } from '@/lib/data'
 
-const iconMap: Record<string, any> = {
+const iconMap: Record<string, React.ComponentType<{ className?: string }>> = {
   moon: Moon,
   hand: Hand,
   zap: Zap,
@@ -22,7 +22,7 @@ const iconMap: Record<string, any> = {
 
 export default function TreatmentExplorer() {
   const [selectedCategory, setSelectedCategory] = useState('all')
-  const [selectedTreatment, setSelectedTreatment] = useState<any>(null)
+  const [selectedTreatment, setSelectedTreatment] = useState<typeof treatments[0] | null>(null)
   const [searchTerm, setSearchTerm] = useState('')
 
   const filteredTreatments = treatments.filter((treatment) => {
@@ -34,14 +34,6 @@ export default function TreatmentExplorer() {
       treatment.description.toLowerCase().includes(searchTerm.toLowerCase())
     return matchesCategory && matchesSearch
   })
-
-  const categoryMap: Record<string, string> = {
-    all: 'all',
-    skin: 'skin & hair',
-    nerves: 'nerves & pain',
-    hormonal: 'hormonal & lifestyle',
-    mind: 'mind & sleep',
-  }
 
   return (
     <section id="treatments" className="py-24 bg-canvas-pure">
@@ -171,7 +163,7 @@ export default function TreatmentExplorer() {
   )
 }
 
-function TreatmentModal({ treatment, onClose }: { treatment: any; onClose: () => void }) {
+function TreatmentModal({ treatment, onClose }: { treatment: typeof treatments[0]; onClose: () => void }) {
   const Icon = iconMap[treatment.icon]
 
   return (

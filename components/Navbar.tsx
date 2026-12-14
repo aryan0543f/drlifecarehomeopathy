@@ -3,6 +3,7 @@
 import { useState, useEffect } from 'react'
 import { Menu, X, Phone, MapPin } from 'lucide-react'
 import Image from 'next/image'
+import Link from 'next/link'
 import { clinicInfo } from '@/lib/data'
 
 export default function Navbar() {
@@ -18,11 +19,11 @@ export default function Navbar() {
   }, [])
 
   const navLinks = [
-    { name: 'About Dr. Anuradha', href: '#about' },
-    { name: 'Treatments', href: '#treatments' },
-    { name: 'How It Works', href: '#how-it-works' },
-    { name: 'Patient Stories', href: '#testimonials' },
-    { name: 'Community Impact', href: '#community' },
+    { name: 'About Dr. Anuradha', href: '/#about' },
+    { name: 'Treatments', href: '/#treatments' },
+    { name: 'How It Works', href: '/#how-it-works' },
+    { name: 'Patient Stories', href: '/#testimonials' },
+    { name: 'Community Impact', href: '/#community' },
     { name: 'Blog', href: '/blog' },
   ]
 
@@ -79,15 +80,28 @@ export default function Navbar() {
 
             {/* Desktop Navigation */}
             <div className="hidden lg:flex items-center gap-4 ml-auto">
-              {navLinks.map((link) => (
-                <a
-                  key={link.name}
-                  href={link.href}
-                  className="text-text-secondary hover:text-healing-emerald transition-colors font-medium text-sm"
-                >
-                  {link.name}
-                </a>
-              ))}
+              {navLinks.map((link) => {
+                if (link.href === '/blog') {
+                  return (
+                    <Link
+                      key={link.name}
+                      href={link.href}
+                      className="text-text-secondary hover:text-healing-emerald transition-colors font-medium text-sm"
+                    >
+                      {link.name}
+                    </Link>
+                  )
+                }
+                return (
+                  <a
+                    key={link.name}
+                    href={link.href}
+                    className="text-text-secondary hover:text-healing-emerald transition-colors font-medium text-sm"
+                  >
+                    {link.name}
+                  </a>
+                )
+              })}
               <a
                 href="#appointment"
                 className="bg-healing-emerald text-canvas-pure px-5 py-2.5 rounded-full font-semibold text-sm hover:bg-healing-teal transition-all shadow-md hover:shadow-lg hover:scale-105"
@@ -114,16 +128,30 @@ export default function Navbar() {
           {isMobileMenuOpen && (
             <div className="lg:hidden pb-6 animate-fade-up">
               <div className="flex flex-col gap-4">
-                {navLinks.map((link) => (
-                  <a
-                    key={link.name}
-                    href={link.href}
-                    onClick={() => setIsMobileMenuOpen(false)}
-                    className="text-text-secondary hover:text-healing-emerald transition-colors font-medium py-2"
-                  >
-                    {link.name}
-                  </a>
-                ))}
+                {navLinks.map((link) => {
+                  if (link.href === '/blog') {
+                    return (
+                      <Link
+                        key={link.name}
+                        href={link.href}
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className="text-text-secondary hover:text-healing-emerald transition-colors font-medium py-2"
+                      >
+                        {link.name}
+                      </Link>
+                    )
+                  }
+                  return (
+                    <a
+                      key={link.name}
+                      href={link.href}
+                      onClick={() => setIsMobileMenuOpen(false)}
+                      className="text-text-secondary hover:text-healing-emerald transition-colors font-medium py-2"
+                    >
+                      {link.name}
+                    </a>
+                  )
+                })}
                 <a
                   href="#appointment"
                   onClick={() => setIsMobileMenuOpen(false)}
