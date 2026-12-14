@@ -73,7 +73,7 @@ export default function WhyHomeopathy() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.1 }}
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
@@ -96,7 +96,7 @@ export default function WhyHomeopathy() {
                 key={benefit.title}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
+                viewport={{ once: true, amount: 0.1 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className={`bg-gradient-to-br ${benefit.color} p-6 rounded-2xl hover:shadow-xl transition-all duration-300 hover:scale-105 border border-healing-emerald/10`}
               >
@@ -118,7 +118,7 @@ export default function WhyHomeopathy() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.1 }}
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
@@ -144,7 +144,7 @@ export default function WhyHomeopathy() {
                   key={step.step}
                   initial={{ opacity: 0, x: index % 2 === 0 ? -20 : 20 }}
                   whileInView={{ opacity: 1, x: 0 }}
-                  viewport={{ once: true }}
+                  viewport={{ once: true, amount: 0.1 }}
                   transition={{ duration: 0.6, delay: index * 0.15 }}
                   className={`flex items-center gap-8 ${
                     index % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'
@@ -182,7 +182,7 @@ export default function WhyHomeopathy() {
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
+          viewport={{ once: true, amount: 0.1 }}
           transition={{ duration: 0.6 }}
           className="mt-20 bg-gradient-to-br from-healing-emerald to-healing-teal p-8 md:p-12 rounded-3xl shadow-2xl text-center"
         >
