@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import { Menu, X, Phone, MapPin } from 'lucide-react'
+import Image from 'next/image'
 import { clinicInfo } from '@/lib/data'
 
 export default function Navbar() {
@@ -22,6 +23,7 @@ export default function Navbar() {
     { name: 'How It Works', href: '#how-it-works' },
     { name: 'Patient Stories', href: '#testimonials' },
     { name: 'Community Impact', href: '#community' },
+    { name: 'Blog', href: '/blog' },
   ]
 
   return (
@@ -54,49 +56,41 @@ export default function Navbar() {
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-20">
+          <div className="flex items-center justify-between h-20 gap-4">
             {/* Logo */}
-            <a href="#" className="flex items-center gap-3 group">
-              <div className="relative">
-                <svg width="48" height="48" viewBox="0 0 48 48" className="transition-transform group-hover:scale-105">
-                  {/* Healing leaf and cross mark */}
-                  <path
-                    d="M24 8C18 8 14 12 14 18C14 24 18 28 24 36C30 28 34 24 34 18C34 12 30 8 24 8Z"
-                    fill="#0F766E"
-                    opacity="0.2"
-                  />
-                  <path
-                    d="M24 10C19 10 16 13 16 18C16 23 19 26 24 33C29 26 32 23 32 18C32 13 29 10 24 10Z"
-                    stroke="#0F766E"
-                    strokeWidth="2"
-                    fill="none"
-                  />
-                  <line x1="24" y1="16" x2="24" y2="26" stroke="#D97706" strokeWidth="2.5" strokeLinecap="round" />
-                  <line x1="19" y1="21" x2="29" y2="21" stroke="#D97706" strokeWidth="2.5" strokeLinecap="round" />
-                </svg>
+            <a href="#" className="flex items-center gap-3 group flex-shrink-0">
+              <div className="relative flex-shrink-0">
+                <Image
+                  src="/Logo_page-0002.png"
+                  alt="Life Care Homeopathy Logo"
+                  width={48}
+                  height={48}
+                  className="transition-transform group-hover:scale-105"
+                  priority
+                />
               </div>
-              <div className="flex flex-col">
-                <span className="text-xl font-heading font-bold text-healing-emerald tracking-tightest">
+              <div className="flex flex-col leading-tight">
+                <span className="text-xl font-heading font-bold text-healing-emerald tracking-tightest whitespace-nowrap">
                   Life Care Homeopathy
                 </span>
-                <span className="text-xs text-text-secondary">Dr. K. Anuradha</span>
+                <span className="text-xs text-text-secondary whitespace-nowrap">Dr. K. Anuradha</span>
               </div>
             </a>
 
             {/* Desktop Navigation */}
-            <div className="hidden lg:flex items-center gap-8 ml-auto">
+            <div className="hidden lg:flex items-center gap-4 ml-auto">
               {navLinks.map((link) => (
                 <a
                   key={link.name}
                   href={link.href}
-                  className="text-text-secondary hover:text-healing-emerald transition-colors font-medium"
+                  className="text-text-secondary hover:text-healing-emerald transition-colors font-medium text-sm"
                 >
                   {link.name}
                 </a>
               ))}
               <a
                 href="#appointment"
-                className="bg-healing-emerald text-canvas-pure px-6 py-3 rounded-full font-semibold hover:bg-healing-teal transition-all shadow-md hover:shadow-lg hover:scale-105"
+                className="bg-healing-emerald text-canvas-pure px-5 py-2.5 rounded-full font-semibold text-sm hover:bg-healing-teal transition-all shadow-md hover:shadow-lg hover:scale-105"
               >
                 Book Consultation
               </a>

@@ -1,6 +1,7 @@
 'use client'
 
 import { MapPin, Phone, Mail, Heart, Youtube, Instagram, Facebook } from 'lucide-react'
+import Image from 'next/image'
 import { clinicInfo } from '@/lib/data'
 
 export default function Footer() {
@@ -14,16 +15,13 @@ export default function Footer() {
           {/* Clinic Info */}
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <svg width="40" height="40" viewBox="0 0 48 48">
-                <path
-                  d="M24 10C19 10 16 13 16 18C16 23 19 26 24 33C29 26 32 23 32 18C32 13 29 10 24 10Z"
-                  stroke="white"
-                  strokeWidth="2"
-                  fill="none"
-                />
-                <line x1="24" y1="16" x2="24" y2="26" stroke="#FEF3C7" strokeWidth="2.5" strokeLinecap="round" />
-                <line x1="19" y1="21" x2="29" y2="21" stroke="#FEF3C7" strokeWidth="2.5" strokeLinecap="round" />
-              </svg>
+              <Image
+                src="/Logo_page-0002.png"
+                alt="Life Care Homeopathy Logo"
+                width={40}
+                height={40}
+                className="transition-transform hover:scale-105"
+              />
               <div>
                 <h3 className="text-xl font-heading font-bold">{clinicInfo.name}</h3>
                 <p className="text-sm text-canvas-pure/80">{clinicInfo.doctor.name}</p>

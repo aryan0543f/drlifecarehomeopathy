@@ -8,7 +8,7 @@ export default function DoctorSpotlight() {
   return (
     <section id="about" className="py-24 bg-canvas-pure">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+        <div className="grid lg:grid-cols-2 gap-12 items-start">
           {/* Left Content */}
           <motion.div
             initial={{ opacity: 0, x: -20 }}
@@ -24,11 +24,35 @@ export default function DoctorSpotlight() {
             <h2 className="text-4xl md:text-5xl font-heading font-bold text-text-primary">
               <span className="text-healing-emerald">Dr. K. Anuradha</span>
               <br />
-              Homeopathic Physician
+              <span className="text-2xl">MD (Homeopathy)</span>
             </h2>
 
+            <div className="bg-healing-light p-4 rounded-xl border border-healing-emerald/20">
+              <p className="text-sm text-healing-emerald leading-relaxed">
+                <strong>Education:</strong> Bachelor&apos;s in Homeopathy, NTR University • Master&apos;s in Homeopathy, Rajiv Gandhi University
+              </p>
+              <div className="grid grid-cols-3 gap-4 mt-3 pt-3 border-t border-healing-emerald/20">
+                <div className="text-center">
+                  <div className="text-2xl font-heading font-bold text-healing-emerald">16+</div>
+                  <div className="text-xs text-text-secondary">Years Experience</div>
+                </div>
+                <div className="text-center">
+                  <div className="text-2xl font-heading font-bold text-healing-emerald">10,000+</div>
+                  <div className="text-xs text-text-secondary">Patients Treated</div>
+                </div>
+                <div className="text-center">
+                  <div className="text-2xl font-heading font-bold text-healing-emerald">2020</div>
+                  <div className="text-xs text-text-secondary">Clinic Founded</div>
+                </div>
+              </div>
+            </div>
+
             <p className="text-lg text-text-secondary leading-relaxed">
-              Dr. Anuradha is not just a practitioner—she&apos;s a compassionate listener, a patient educator, and a trusted guide on your wellness journey. Her approach combines deep constitutional homeopathy with practical lifestyle guidance, ensuring every patient feels heard, understood, and empowered.
+              Dr. Anuradha is not just a practitioner—she&apos;s a compassionate listener, a patient educator, and a trusted guide on your wellness journey. With 16 years of experience treating patients across the globe, she has established herself as a leading homeopathic physician with expertise in both in-clinic and online consultations.
+            </p>
+
+            <p className="text-text-secondary leading-relaxed">
+              After working in corporate clinics and gaining extensive experience, Dr. Anuradha founded Life Care Homeopathy in 2020 to provide personalized constitutional care. Her approach combines deep homeopathic knowledge with practical lifestyle guidance, ensuring every patient feels heard, understood, and empowered.
             </p>
 
             <div className="space-y-4">
@@ -52,10 +76,10 @@ export default function DoctorSpotlight() {
                 </div>
                 <div>
                   <h4 className="font-heading font-bold text-text-primary mb-1">
-                    Clear Communication & Education
+                    Expert in Online & Corporate Consultations
                   </h4>
                   <p className="text-text-secondary">
-                    She explains treatment plans, dietary recommendations, and expected timelines in simple, reassuring terms—no medical jargon.
+                    With extensive experience in telemedicine and corporate wellness programs, Dr. Anuradha provides accessible, high-quality care to patients across the globe.
                   </p>
                 </div>
               </div>
@@ -66,10 +90,10 @@ export default function DoctorSpotlight() {
                 </div>
                 <div>
                   <h4 className="font-heading font-bold text-text-primary mb-1">
-                    Proven Track Record
+                    Proven Track Record with 10,000+ Patients
                   </h4>
                   <p className="text-text-secondary">
-                    Hundreds of patients have experienced lasting relief from chronic conditions ranging from thyroid and skin disorders to anxiety and nerve pain.
+                    From fertility challenges to chronic conditions, Dr. Anuradha has successfully treated thousands of patients with high success rates and lasting results.
                   </p>
                 </div>
               </div>

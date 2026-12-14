@@ -2,9 +2,20 @@ export const clinicInfo = {
   name: 'Life Care Homeopathy',
   doctor: {
     name: 'Dr. K. Anuradha',
-    title: 'Homeopathic Physician',
+    title: 'MD (Homeopathy)',
+    degree: 'Bachelor\'s in Homeopathy - NTR University | Master\'s in Homeopathy - Rajiv Gandhi University',
     specialization: 'Constitutional Homeopathy & Holistic Wellness',
-    honors: "Felicitated on Women's Day for women's health & nutrition awareness campaigns and free community health camps"
+    experience: '16 years',
+    patientsServed: '10,000+',
+    clinicEstablished: '2020',
+    honors: "Felicitated on Women's Day for women's health & nutrition awareness campaigns and free community health camps",
+    expertise: [
+      'Online consultations',
+      'Corporate wellness programs',
+      'Fertility treatments',
+      'Chronic disease management',
+      'Women\'s health'
+    ]
   },
   contact: {
     phone: '+91 9392346967',
