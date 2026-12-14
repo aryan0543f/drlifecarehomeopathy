@@ -13,9 +13,10 @@ export const clinicInfo = {
     mapUrl: 'https://maps.google.com/?q=D.No.+258,+Lingeswara+Nagar,+Bairagi+Pattedha,+Tirupati'
   },
   social: {
-    youtube: '#',
-    instagram: '#',
-    facebook: '#'
+    youtube: 'https://www.youtube.com/@drlifecarehomeopathy4305',
+    youtubeVideo: 'https://youtu.be/QGHbvPgSnMo',
+    instagram: 'https://www.instagram.com/dr_lifecarehomeopathy/',
+    facebook: 'https://www.facebook.com/drlifecarehomeopathy/'
   }
 }
 

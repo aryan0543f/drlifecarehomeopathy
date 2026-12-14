@@ -125,35 +125,49 @@ export default function DoctorSpotlight() {
               </div>
             </div>
 
-            {/* YouTube Channel Card (Graceful Fallback) */}
-            <div className="bg-canvas-sage p-6 rounded-2xl border border-healing-emerald/10">
-              <div className="flex items-center gap-3 mb-4">
-                <div className="w-10 h-10 rounded-lg bg-healing-emerald flex items-center justify-center">
-                  <Video className="w-5 h-5 text-canvas-pure" />
-                </div>
-                <div>
-                  <h4 className="font-heading font-bold text-text-primary">
-                    Health Education Videos
-                  </h4>
-                  <p className="text-sm text-text-secondary">
-                    Learn about homeopathy & wellness
-                  </p>
-                </div>
+            {/* YouTube Channel Card */}
+            <div className="bg-canvas-sage rounded-2xl overflow-hidden border border-healing-emerald/10 shadow-lg">
+              <div className="aspect-video bg-gradient-to-br from-healing-emerald to-healing-teal relative">
+                <iframe
+                  width="100%"
+                  height="100%"
+                  src="https://www.youtube.com/embed/QGHbvPgSnMo"
+                  title="Dr. K. Anuradha - Life Care Homeopathy"
+                  frameBorder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  className="absolute inset-0"
+                ></iframe>
               </div>
-              <p className="text-text-secondary text-sm mb-4">
-                Dr. Anuradha shares valuable health tips, treatment insights, and wellness guidance through educational videos. Stay informed about natural healing approaches and preventive care.
-              </p>
-              <a
-                href={clinicInfo.social.youtube}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-healing-emerald font-semibold hover:underline"
-              >
-                Visit Our Channel
-                <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                </svg>
-              </a>
+              <div className="p-6">
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="w-10 h-10 rounded-lg bg-healing-emerald flex items-center justify-center">
+                    <Video className="w-5 h-5 text-canvas-pure" />
+                  </div>
+                  <div>
+                    <h4 className="font-heading font-bold text-text-primary">
+                      Health Education Videos
+                    </h4>
+                    <p className="text-sm text-text-secondary">
+                      Learn about homeopathy & wellness
+                    </p>
+                  </div>
+                </div>
+                <p className="text-text-secondary text-sm mb-4">
+                  Dr. Anuradha shares valuable health tips, treatment insights, and wellness guidance through educational videos. Stay informed about natural healing approaches and preventive care.
+                </p>
+                <a
+                  href={clinicInfo.social.youtube}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 text-healing-emerald font-semibold hover:underline"
+                >
+                  Watch More Videos
+                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
             </div>
           </motion.div>
         </div>
