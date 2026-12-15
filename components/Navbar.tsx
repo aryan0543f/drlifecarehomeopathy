@@ -92,6 +92,17 @@ export default function Navbar() {
                     </Link>
                   )
                 }
+                if (link.href.startsWith('/#')) {
+                  return (
+                    <Link
+                      key={link.name}
+                      href={link.href}
+                      className="text-text-secondary hover:text-healing-emerald transition-colors font-medium text-sm"
+                    >
+                      {link.name}
+                    </Link>
+                  )
+                }
                 return (
                   <a
                     key={link.name}
@@ -102,12 +113,12 @@ export default function Navbar() {
                   </a>
                 )
               })}
-              <a
+              <Link
                 href="/#appointment"
                 className="bg-healing-emerald text-canvas-pure px-5 py-2.5 rounded-full font-semibold text-sm hover:bg-healing-teal transition-all shadow-md hover:shadow-lg hover:scale-105"
               >
                 Book Consultation
-              </a>
+              </Link>
             </div>
 
             {/* Mobile Menu Button */}
@@ -141,6 +152,18 @@ export default function Navbar() {
                       </Link>
                     )
                   }
+                  if (link.href.startsWith('/#')) {
+                    return (
+                      <Link
+                        key={link.name}
+                        href={link.href}
+                        onClick={() => setIsMobileMenuOpen(false)}
+                        className="text-text-secondary hover:text-healing-emerald transition-colors font-medium py-2"
+                      >
+                        {link.name}
+                      </Link>
+                    )
+                  }
                   return (
                     <a
                       key={link.name}
@@ -152,13 +175,13 @@ export default function Navbar() {
                     </a>
                   )
                 })}
-                <a
+                <Link
                   href="/#appointment"
                   onClick={() => setIsMobileMenuOpen(false)}
                   className="bg-healing-emerald text-canvas-pure px-6 py-3 rounded-full font-semibold text-center hover:bg-healing-teal transition-all shadow-md"
                 >
                   Book Consultation
-                </a>
+                </Link>
               </div>
             </div>
           )}
